@@ -5,7 +5,7 @@ import { defineConfig } from 'vitest/config';
 
 const root = dirname(fileURLToPath(import.meta.url));
 
-// Integration tests hit the local Supabase stack on http://127.0.0.1:54321.
+// Integration tests hit the local Supabase stack on http://127.0.0.1:54331.
 // Run via `pnpm test:integration`, which loads `.env.test` via dotenv-cli so
 // SUPABASE_URL + service-role JWT are available. The default `pnpm test`
 // run (vitest.config.ts) excludes these by glob so the unit suite stays
