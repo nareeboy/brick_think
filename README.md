@@ -20,7 +20,7 @@ Stack: Next.js 15 App Router, React 19, Supabase (Postgres + Auth + Storage + RL
 | --------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | Dev server (default)        | `http://localhost:3000`                                              | `pnpm dev` — talks to **remote** Supabase                                       |
 | Dev server (local Supabase) | `http://localhost:3000`                                              | `pnpm dev:e2e` — talks to **local** Supabase via `.env.test`                    |
-| Local Supabase API          | `http://127.0.0.1:54321`                                             | Started by `pnpm db:start`                                                      |
+| Local Supabase API          | `http://127.0.0.1:54331`                                             | Started by `pnpm db:start`                                                      |
 | Local Supabase DB           | `postgresql://postgres:postgres@127.0.0.1:54322/postgres`            | direct psql / docker exec                                                       |
 | Local Supabase Studio       | `http://127.0.0.1:54323`                                             | SQL editor, table editor, auth users                                            |
 | Local Mailpit               | `http://127.0.0.1:54324`                                             | Catches magic-link emails sent by local stack                                   |

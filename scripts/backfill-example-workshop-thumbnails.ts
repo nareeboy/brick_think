@@ -9,7 +9,7 @@
 // their thumbnails from the builder — are left alone.
 //
 // LOCAL example (never point this at prod casually):
-//   NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 \
+//   NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54331 \
 //   SUPABASE_SERVICE_ROLE_KEY=<local service_role key> \
 //   pnpm exec tsx scripts/backfill-example-workshop-thumbnails.ts
 import ws from 'ws';

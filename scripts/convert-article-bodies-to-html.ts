@@ -5,7 +5,7 @@
 // Markdown that starts with a stray '<' such as "<3 great ideas" is correctly
 // converted rather than skipped). Run once per environment AFTER the rename migration.
 // LOCAL example (never point this at prod casually):
-//   NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54321 \
+//   NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54331 \
 //   SUPABASE_SERVICE_ROLE_KEY=<local service_role key> \
 //   pnpm exec tsx scripts/convert-article-bodies-to-html.ts
 import ws from 'ws';

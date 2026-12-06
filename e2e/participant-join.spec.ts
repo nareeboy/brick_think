@@ -39,10 +39,10 @@ import type { BrowserContext, Page } from '@playwright/test';
 import { expect, suppressFirstRunOverlays, test } from './fixtures';
 
 // Local Supabase service-role JWT — the well-known demo key from .env.test.
-// Safe to inline here: the JWT is meaningless outside http://127.0.0.1:54321.
+// Safe to inline here: the JWT is meaningless outside http://127.0.0.1:54331.
 const LOCAL_SERVICE_ROLE_KEY =
   'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImV4cCI6MTk4MzgxMjk5Nn0.EGIM96RAZx35lJzdJsyH-qQwv8Hdp7fsn3W0YpN81IU';
-const LOCAL_SUPABASE_URL = 'http://127.0.0.1:54321';
+const LOCAL_SUPABASE_URL = 'http://127.0.0.1:54331';
 
 function makeParticipantEmail(label: string): string {
   const suffix = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
